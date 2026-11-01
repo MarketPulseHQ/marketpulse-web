@@ -1,24 +1,12 @@
-import { APP_CONFIG } from "./config/app";
+import AppLayout from "./components/layout/AppLayout";
+import DashboardPage from "./features/dashboard/DashboardPage";
+import "./styles/dashboard.css";
 
 function App() {
     return (
-        <main
-            style={{
-                minHeight: "100vh",
-                display: "grid",
-                placeItems: "center",
-            }}
-        >
-            <section
-                style={{
-                    textAlign: "center",
-                }}
-            >
-                <h1>{APP_CONFIG.name}</h1>
-
-                <p>{APP_CONFIG.tagline}</p>
-            </section>
-        </main>
+        <AppLayout>
+            <DashboardPage />
+        </AppLayout>
     );
 }
 
